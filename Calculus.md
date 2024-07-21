@@ -1,11 +1,11 @@
-# Help on module calculus:
-
+Help on module calculus:
+```
 NAME
     calculus - Created on Thu Jun 27 2024, 16:30:54
 
 DESCRIPTION
     @author: Amoy Ashesh
-```
+
 FUNCTIONS
     derv_central_diff(x, y, x0)
         This function computes the central difference (crude numerical second derivative) of a given set of data points
